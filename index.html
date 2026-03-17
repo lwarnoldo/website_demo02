@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas Choice Roofing | Austin's Top-Rated Roofers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --texas-red: #c8102e;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+        }
+        
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/id/1025/1920/1080?blur=2');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        .sticky-cta { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    </style>
+</head>
+<body class="bg-white text-gray-800 overflow-x-hidden">
+
+    <!-- Sticky Nav + CTA -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center font-bold text-2xl">TX</div>
+                <span class="text-2xl font-bold">Texas Choice Roofing</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium">
+                <a href="#services" class="hover:text-red-600 transition">Services</a>
+                <a href="#why-us" class="hover:text-red-600 transition">Why Us</a>
+                <a href="#reviews" class="hover:text-red-600 transition">Reviews</a>
+                <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+            </div>
+            <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})"
+                    class="bg-red-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-red-700 transition sticky-cta">
+                Get Free Inspection
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                Austin's 5.0-Star Roofing Experts
+            </h1>
+            <p class="text-2xl md:text-3xl font-light mb-10 max-w-3xl mx-auto">
+                Roof Repair • Replacement • Metal • Shingle • Insurance Claims
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white text-xl font-bold px-12 py-6 rounded-full transition">
+                    Free Roof Inspection Now
+                </a>
+                <a href="tel:+15127749149" class="border-2 border-white hover:bg-white hover:text-red-600 text-xl font-bold px-12 py-6 rounded-full transition flex items-center justify-center gap-3">
+                    <i class="fas fa-phone"></i> (512) 774-9149
+                </a>
+            </div>
+            <div class="mt-12 flex flex-wrap justify-center gap-8 text-lg">
+                <div class="flex items-center gap-3">
+                    <i class="fas fa-star text-yellow-400 text-3xl"></i>
+                    <span>5.0 (189 Reviews)</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i class="fas fa-shield-alt text-yellow-400 text-3xl"></i>
+                    <span>Insurance Experts</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i class="fas fa-clock text-yellow-400 text-3xl"></i>
+                    <span>Fast & Fair</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="bg-gray-100 py-8">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-5xl font-bold text-red-600">5.0</div>
+                <p class="text-gray-600">189 Google Reviews</p>
+            </div>
+            <div>
+                <i class="fas fa-medal text-6xl text-red-600 mb-2"></i>
+                <p class="text-gray-600">Thorough Inspections</p>
+            </div>
+            <div>
+                <i class="fas fa-file-invoice-dollar text-6xl text-red-600 mb-2"></i>
+                <p class="text-gray-600">Insurance Claims Help</p>
+            </div>
+            <div>
+                <i class="fas fa-tools text-6xl text-red-600 mb-2"></i>
+                <p class="text-gray-600">Metal & Shingle Pros</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">What We Do Best</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-gray-50 p-10 rounded-3xl text-center card-hover transition-all duration-300">
+                    <i class="fas fa-search text-6xl text-red-600 mb-6"></i>
+                    <h3 class="text-3xl font-bold mb-4">Free Inspections</h3>
+                    <p class="text-lg text-gray-600">Spot hail damage, leaks, or wear fast — no pressure, just honest advice.</p>
+                </div>
+                <div class="bg-gray-50 p-10 rounded-3xl text-center card-hover transition-all duration-300">
+                    <i class="fas fa-sync-alt text-6xl text-red-600 mb-6"></i>
+                    <h3 class="text-3xl font-bold mb-4">Roof Replacement</h3>
+                    <p class="text-lg text-gray-600">Shingle, metal, flat — durable, beautiful, energy-efficient upgrades.</p>
+                </div>
+                <div class="bg-gray-50 p-10 rounded-3xl text-center card-hover transition-all duration-300">
+                    <i class="fas fa-file-signature text-6xl text-red-600 mb-6"></i>
+                    <h3 class="text-3xl font-bold mb-4">Insurance Claims</h3>
+                    <p class="text-lg text-gray-600">We handle paperwork, adjusters, and approvals — you get a new roof with minimal hassle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why-us" class="py-20 bg-red-600 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-12">Why Austin Chooses Us</h2>
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <i class="fas fa-star text-7xl mb-6"></i>
+                    <p class="text-2xl font-bold">5.0 Stars</p>
+                    <p>Real reviews from happy homeowners</p>
+                </div>
+                <div>
+                    <i class="fas fa-bolt text-7xl mb-6"></i>
+                    <p class="text-2xl font-bold">Fast Response</p>
+                    <p>Emergency fixes when you need them</p>
+                </div>
+                <div>
+                    <i class="fas fa-dollar-sign text-7xl mb-6"></i>
+                    <p class="text-2xl font-bold">Fair Pricing</p>
+                    <p>No surprises, just value</p>
+                </div>
+                <div>
+                    <i class="fas fa-handshake text-7xl mb-6"></i>
+                    <p class="text-2xl font-bold">Honest Team</p>
+                    <p>Drew, Jon, David & crew — trusted pros</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">What Austin Says</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="text-yellow-400 text-3xl mb-4">★★★★★</div>
+                    <p class="italic text-lg mb-6">"Fair price, fast work, and left my yard spotless. Highly recommend!"</p>
+                    <p class="font-bold">Luke Noack</p>
+                    <p class="text-gray-500 text-sm">2 months ago</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="text-yellow-400 text-3xl mb-4">★★★★★</div>
+                    <p class="italic text-lg mb-6">"David and Justin were top-notch — knowledgeable, caring, and got it right."</p>
+                    <p class="font-bold">Freddie Unknown</p>
+                    <p class="text-gray-500 text-sm">Local Guide • 1 month ago</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg">
+                    <div class="text-yellow-400 text-3xl mb-4">★★★★★</div>
+                    <p class="italic text-lg mb-6">"Jon guided me perfectly through the insurance process — prompt and helpful."</p>
+                    <p class="font-bold">Denise Christian</p>
+                    <p class="text-gray-500 text-sm">3 months ago</p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="https://g.page/txchoiceroofing" target="_blank" class="text-red-600 font-bold text-xl hover:underline">
+                    See All 189 Reviews on Google →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="bg-gradient-to-r from-red-600 to-red-800 py-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-5xl font-bold mb-8">Ready to Protect Your Home?</h2>
+            <p class="text-2xl mb-10">Free inspection • Fair quotes • 5.0-star service</p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="#contact" class="bg-white text-red-600 text-2xl font-bold px-16 py-6 rounded-full hover:bg-gray-100 transition">
+                    Schedule Free Inspection
+                </a>
+                <a href="tel:+15127749149" class="border-2 border-white text-2xl font-bold px-16 py-6 rounded-full hover:bg-white hover:text-red-600 transition flex items-center justify-center gap-4">
+                    <i class="fas fa-phone"></i> Call (512) 774-9149
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-5xl font-bold mb-8">Get in Touch</h2>
+                <div class="space-y-6 text-lg">
+                    <div class="flex items-start gap-6">
+                        <i class="fas fa-map-marker-alt text-5xl text-red-600"></i>
+                        <div>
+                            <p class="font-bold">1621 E 6th St #1113</p>
+                            <p>Austin, TX 78702</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <i class="fas fa-phone text-5xl text-red-600"></i>
+                        <a href="tel:+15127749149" class="text-3xl font-bold hover:text-red-600">(512) 774-9149</a>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <i class="fas fa-clock text-5xl text-red-600"></i>
+                        <p>Open until 6 PM • Mon–Sat</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-100 p-10 rounded-3xl">
+                <form class="space-y-6">
+                    <input type="text" placeholder="Your Name" class="w-full p-5 rounded-xl border focus:outline-none focus:border-red-600">
+                    <input type="tel" placeholder="Phone Number" class="w-full p-5 rounded-xl border focus:outline-none focus:border-red-600">
+                    <textarea placeholder="Tell us about your roof (hail damage? Replacement?)" rows="5" class="w-full p-5 rounded-xl border focus:outline-none focus:border-red-600"></textarea>
+                    <button type="submit" class="w-full bg-red-600 text-white py-6 rounded-full text-xl font-bold hover:bg-red-700">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-2xl font-bold mb-4">Texas Choice Roofing</p>
+            <p class="mb-6">Austin's Trusted Roofers • 5.0 Stars • Licensed & Insured</p>
+            <p>&copy; 2026 Texas Choice Roofing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
